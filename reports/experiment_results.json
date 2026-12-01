@@ -1,0 +1,56 @@
+[
+    {
+        "experiment": "ce_k1",
+        "loss": "Standard Partial CE (pCE)",
+        "points_per_class": 1,
+        "best_mIoU": 0.1758318001355882,
+        "pixel_accuracy": 0.137481689453125,
+        "macro_f1": 0.22335472667396133,
+        "best_epoch": 4
+    },
+    {
+        "experiment": "ce_k5",
+        "loss": "Standard Partial CE (pCE)",
+        "points_per_class": 5,
+        "best_mIoU": 0.17940800441125715,
+        "pixel_accuracy": 0.267974853515625,
+        "macro_f1": 0.24195555870601013,
+        "best_epoch": 3
+    },
+    {
+        "experiment": "ce_k20",
+        "loss": "Standard Partial CE (pCE)",
+        "points_per_class": 20,
+        "best_mIoU": 0.23596688462431076,
+        "pixel_accuracy": 0.426300048828125,
+        "macro_f1": 0.288866011008724,
+        "best_epoch": 5
+    },
+    {
+        "experiment": "focal_k1",
+        "loss": "Partial Focal CE (pfCE)",
+        "points_per_class": 1,
+        "best_mIoU": 0.04127197265625,
+        "pixel_accuracy": 0.20635986328125,
+        "macro_f1": 0.06842398178598533,
+        "best_epoch": 1
+    },
+    {
+        "experiment": "focal_k5",
+        "loss": "Partial Focal CE (pfCE)",
+        "points_per_class": 5,
+        "best_mIoU": 0.0752685546875,
+        "pixel_accuracy": 0.3763427734375,
+        "macro_f1": 0.10937472283813747,
+        "best_epoch": 1
+    },
+    {
+        "experiment": "focal_k20",
+        "loss": "Partial Focal CE (pfCE)",
+        "points_per_class": 20,
+        "best_mIoU": 0.19086383650107389,
+        "pixel_accuracy": 0.439849853515625,
+        "macro_f1": 0.25411448547842613,
+        "best_epoch": 2
+    }
+]
